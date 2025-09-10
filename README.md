@@ -108,3 +108,4 @@ MIT License
 ## Автор
 [kompromizz]
 
+Поддержи донатиком : TRC20 : TPGYp2qozG9gdhLKHkbSM2un94L76BoroV
